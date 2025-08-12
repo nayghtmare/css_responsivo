@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EBAC Shoes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#" aria-label="Página inicial">
+        <span class="brand__logo" aria-hidden="true">🛍️</span>
+        <span class="brand__name">Minha Loja</span>
+      </a>
+
+      <nav class="nav" aria-label="principal">
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#produtos" class="nav__link">Produtos</a>
+      </nav>
+
+      <button class="cart" aria-label="Abrir carrinho">
+        <span class="cart__icon" aria-hidden="true">🛒</span>
+        <span class="cart__count" id="cartCount" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1>Bem-vindo à EBAC Shoes</h1>
+        <p>Produtos selecionados com carinho, entrega rápida e suporte amigo.</p>
+        <a class="btn btn--primary" href="#produtos">Ver produtos</a>
+      </div>
+    </section>
+
+    <!-- SOBRE A LOJA -->
+    <section id="sobre" class="section">
+      <div class="container about">
+        <div class="about__image">
+          <!-- Imagem de placeholder; troque pelo seu arquivo -->
+          <img src="https://assets.multiplan.com.br/Multiplan/filer_public/04/fa/04fa45e1-b703-4fb4-bdf4-476648e096bf/world_tennis_014.jpg?ims=x800"
+               alt="Fachada da loja com vitrine iluminada" loading="lazy">
+        </div>
+        <div class="about__content">
+          <h2>Sobre a loja</h2>
+          <p>
+            Somos apaixonados por oferecer uma experiência incrível de compra. Curadoria de qualidade,
+            preços justos e atendimento humano. Desde 2020, já entregamos milhares de pedidos no Brasil inteiro.
+          </p>
+          <ul class="about__list">
+            <li>📦 Envio em até 24h</li>
+            <li>🔒 Pagamento seguro</li>
+            <li>💬 Suporte dedicado</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="section section--gray">
+      <div class="container">
+        <h2 class="section__title">Produtos em destaque</h2>
+
+        <div class="grid products" role="list">
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://imgcentauro-a.akamaihd.net/1300x1300/97360651A9.jpg"
+                 alt="Produto 1" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Adidas modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Adidas preto disponível nos tamanhos 37 a 42.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 79,90</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Camiseta Tech">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://shoemix.fbitsstatic.net/img/p/tenis-casual-nike-off-white-court-legacy-lift-77343/303832-1.jpg?w=670&h=670&v=no-change&qs=ignore"
+                 alt="Produto 2" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Nike modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Nike preto disponível nos tamanhos 37 a 42.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 199,00</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Mochila Daily">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://acdn-us.mitiendanube.com/stores/001/155/809/products/image-4161-039c5ed36d1aeebfef16747628381527-640-0.png"
+                 alt="Produto 3" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Vans modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Vans preto disponível nos tamanhos 37 a 42.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 349,00</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Fone Focus">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://images.yampi.me/assets/stores/miranda-shoes/uploads/images/tenis-infantil-vans-preto-branco-00-65eb6bcc18c33-large.jpg"
+                 alt="Produto 4" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Vans infantil modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Vans preto disponível nos tamanhos 27 ao 32.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 89,00</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Garrafa Térmica">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="grid products" role="list">
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://imgcentauro-a.akamaihd.net/1300x1300/97360651A9.jpg"
+                 alt="Produto 1" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Adidas modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Adidas preto disponível nos tamanhos 37 a 42.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 79,90</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Camiseta Tech">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://shoemix.fbitsstatic.net/img/p/tenis-casual-nike-off-white-court-legacy-lift-77343/303832-1.jpg?w=670&h=670&v=no-change&qs=ignore"
+                 alt="Produto 2" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Nike modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Nike preto disponível nos tamanhos 37 a 42.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 199,00</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Mochila Daily">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://acdn-us.mitiendanube.com/stores/001/155/809/products/image-4161-039c5ed36d1aeebfef16747628381527-640-0.png"
+                 alt="Produto 3" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Vans modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Vans preto disponível nos tamanhos 37 a 42.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 349,00</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Fone Focus">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" role="listitem">
+            <img class="product-card__image"
+                 src="https://images.yampi.me/assets/stores/miranda-shoes/uploads/images/tenis-infantil-vans-preto-branco-00-65eb6bcc18c33-large.jpg"
+                 alt="Produto 4" loading="lazy">
+            <div class="product-card__body">
+              <h3 class="product-card__title">Tênis Vans infantil modelo XPTO</h3>
+              <p class="product-card__desc">Tênis Vans preto disponível nos tamanhos 27 ao 32.</p>
+              <div class="product-card__cta">
+                <span class="price">R$ 89,00</span>
+                <button class="btn btn--ghost add-to-cart" data-product="Garrafa Térmica">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </article>
+        </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Minha Loja — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
